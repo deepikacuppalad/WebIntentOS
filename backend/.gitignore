@@ -1,0 +1,73 @@
+
+# ==========================================
+# WebIntentOS - Root Git Ignore
+# ==========================================
+
+# ---------- Sensitive configuration ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# Spring Boot application secrets
+/backend/src/main/resources/application.properties
+/backend/src/main/resources/application-local.properties
+
+# ---------- React frontend ----------
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+
+# ---------- Spring Boot / Maven ----------
+/backend/target/
+**/target/
+.mvn/wrapper/maven-wrapper.jar
+
+# ---------- Java build files ----------
+*.class
+*.jar
+*.war
+*.ear
+
+# ---------- IDE files ----------
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / Spring Tool Suite
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+.apt_generated/
+.factorypath
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# ---------- Logs and temporary files ----------
+*.log
+logs/
+tmp/
+temp/
+
+# ---------- Operating system ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Build folders ----------
+build/
+dist/
